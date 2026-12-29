@@ -1,7 +1,7 @@
 import express from 'express';
 import { fileURLToPath } from 'node:url';
 
-const MAX_NAME_LENGTH = 80;
+const MAX_NAME_LENGTH = 30;
 const frontendDist = fileURLToPath(new URL('../../frontend/dist', import.meta.url));
 
 // Cada instancia tiene su propio array: los tests no comparten estado.
